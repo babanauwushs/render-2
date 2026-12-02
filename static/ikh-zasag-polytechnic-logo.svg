@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">Их Засаг Политехник коллежийн лого</title>
+  <defs>
+    <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#f7cf70"/><stop offset="1" stop-color="#d99119"/></linearGradient>
+    <linearGradient id="blue" x2="0" y2="1"><stop stop-color="#167b91"/><stop offset="1" stop-color="#103e68"/></linearGradient>
+  </defs>
+  <circle cx="80" cy="80" r="75" fill="#fff" stroke="url(#gold)" stroke-width="5"/>
+  <circle cx="80" cy="80" r="63" fill="url(#blue)"/>
+  <path d="M37 66 80 37l43 29v43H37z" fill="#fff" opacity=".96"/>
+  <path d="M48 69 80 47l32 22v8H48z" fill="url(#gold)"/>
+  <path d="M55 80h14v29H55zm36 0h14v29H91zM74 85h12v24H74z" fill="#17486e"/>
+  <path d="M28 119h104" stroke="#f4c252" stroke-width="4" stroke-linecap="round"/>
+  <text x="80" y="136" fill="#fff" font-family="Arial,sans-serif" font-size="9" font-weight="700" text-anchor="middle">ИХ ЗАСАГ · 2007</text>
+</svg>

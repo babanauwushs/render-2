@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: ikh-zasag-polytechnic
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 120
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: FLASK_SECRET_KEY
+        generateValue: true
+      - key: FLASK_ADMIN_USERNAME
+        sync: false
+      - key: FLASK_ADMIN_PASSWORD
+        sync: false
